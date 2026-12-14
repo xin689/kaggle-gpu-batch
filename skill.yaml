@@ -1,0 +1,5 @@
+name: kaggle_gpu_batch
+title: Kaggle GPU Batch Jobs
+description: Run a batch GPU job on Kaggle from a correctly packaged dataset, poll it to completion, and verify the output.
+category: Work and knowledge
+version: "1.0.0"
